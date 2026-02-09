@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>XemPhim</title>
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<header class="header">
+    <h1>Rạp Phim</h1>
+    <label class="switch">
+        <input type="checkbox" id="themeToggle" />
+        <span class="slider"></span>
+    </label>
+</header>
+
+<div class="container">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+        <input type="text" id="searchInput" placeholder="Tìm kiếm phim..." />
+        <h3>Thể loại</h3>
+        <div id="genreFilters"></div>
+    </aside>
+
+    <!-- MAIN -->
+    <main>
+        <div id="movieList" class="movie-grid"></div>
+    </main>
+
+</div>
+
+<!-- MODAL -->
+<div id="movieModal" class="modal">
+    <div class="modal-content">
+        <span id="closeModal">&times;</span>
+        <div id="modalBody"></div>
+    </div>
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>
